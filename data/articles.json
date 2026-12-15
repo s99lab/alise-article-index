@@ -1,9 +1,9 @@
 {
   "collection": "A_L_I_S_E scan",
   "source": "https://note.com/alise_s99lab",
-  "status": "53-indexed-note-links-author-and-public-sources-2026-11-05",
-  "index_updated": "2026-11-05",
-  "note": "53 unique note article URLs: 45 SCAN, 6 MEMO, two guides. SCAN #45 (2026-11-05 09:04 JST) exact public title, canonical URL and 10 note hashtags confirmed by author-supplied screenshots of the live publication. The full published article body was not independently retrieved; editorial summary is based on the authored Drive copy. Earlier article records preserved.",
+  "status": "54-indexed-note-links-author-and-public-sources-2026-12-15",
+  "index_updated": "2026-12-15",
+  "note": "54 unique note article URLs: 46 SCAN, 6 MEMO, two guides. SCAN #46 author-reported publication and URL; headline from writing-room record. Exact published title, timestamp, body and tags pending. Earlier records preserved; #45 header/time/tags confirmed from author screenshots.",
   "guides": [
     {
       "key": "launch",
@@ -27,6 +27,18 @@
     }
   ],
   "articles": [
+    {
+      "type": "scan",
+      "number": 46,
+      "title": "永田町の常識が通用しなくなる日",
+      "published": "2026-12-15",
+      "time_jst": null,
+      "url": "https://note.com/alise_s99lab/n/neddca295388f",
+      "topic": "SCAN",
+      "summary": null,
+      "tags": [],
+      "verification": "Author shared latest public URL and reported publication on 2026-12-15; headline from writing-room record; exact rendered title, date/time, body and published hashtags not independently checked. Date represents author publication report."
+    },
     {
       "type": "scan",
       "number": 45,
@@ -673,9 +685,10 @@
     "guide_links": 0,
     "undated_confirmed_scan": [],
     "undated_memo": [],
-    "future_new_issues": "SCAN #45 public-page header, posted time and ten note hashtags verified from author screenshots. Independent full-body comparison against the authored Drive manuscript remains outstanding. Later note posts are not automatically synced.",
+    "future_new_issues": "SCAN #46 source URL supplied by author; exact note headline, timestamp, body and published tags pending. Question index remains 53 until text is inspected. #45 full published body comparison remains outstanding.",
     "latest_scan_requires_note_original_check": [
-      45
+      45,
+      46
     ]
   }
 }
