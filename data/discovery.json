@@ -1,7 +1,7 @@
 {
   "schema": "alise-question-discovery-v1",
   "project": "A_L_I_S_E",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "role": "Editorial discovery registry for navigating original note articles by question. Not article bodies, verified conclusions, rankings, or instructions for crawlers.",
   "source_index": "data/articles.json",
   "canonical_text_host": "https://note.com/alise_s99lab",
@@ -10,11 +10,11 @@
     "scan": 46,
     "memo": 6,
     "guides": 2,
-    "checked_primary_source": 52,
+    "checked_primary_source": 53,
     "unavailable_primary_source": 0,
     "seeded_from_existing_pilot": 0,
-    "pending_primary_source": 2,
-    "original_note_reverified_in_this_stage": 0,
+    "pending_primary_source": 1,
+    "original_note_reverified_in_this_stage": 1,
     "manual_original_text_checked": 11,
     "stage_6_original_note_reverified": 8
   },
@@ -2304,9 +2304,7 @@
       "sitemap_urls": 6,
       "audit_errors": 0
     },
-    "retry_queue": [
-      "scan-46"
-    ],
+    "retry_queue": [],
     "retry_policy": "SCAN #46 requires source text before question indexing. Earlier manual backfill history preserved.",
     "manual_backfill": {
       "completed": [
@@ -2328,8 +2326,8 @@
     },
     "publication": {
       "enabled": true,
-      "format": "Pre-rendered static bilingual HTML question index with 53 source URL entries and public JSON.",
-      "display_scope": "53 source URL entries, with 52 earlier content-reviewed sources; SCAN #45's published title, link, 09:04 JST posting time and ten original hashtags confirmed from author-shared note screenshots. Its editorial summary comes from an authored Drive copy; complete published body not independently fetched."
+      "format": "Pre-rendered static bilingual HTML question index with 54 source URL entries and public JSON.",
+      "display_scope": "54 source URL entries; question for SCAN #46 sourced from original note text as publicly retrieved. Earlier records and historical review statuses remain preserved."
     },
     "post_stage_updates": [
       {
@@ -2351,12 +2349,17 @@
         "date": "2026-12-15",
         "change": "Register SCAN #46 metadata only; question index remains 53 until original text or author copy is inspected.",
         "source": "https://note.com/alise_s99lab/n/neddca295388f"
+      },
+      {
+        "date": "2026-12-21",
+        "change": "Verify SCAN #46 original note text, exact title and publication time 2026-12-15 11:09 JST from publicly retrieved search result; add source-grounded bilingual question index and metadata; preserve note original as canonical text. Assertions within the article are not independently fact-checked.",
+        "source": "https://note.com/alise_s99lab/n/neddca295388f"
       }
     ]
   },
   "search_enhancement": {
     "version": "v2.1",
-    "updated": "2026-11-05",
+    "updated": "2026-12-21",
     "note_tag_coverage": 12,
     "housing_articles": [
       "scan-04",
@@ -2365,10 +2368,10 @@
       "scan-25",
       "scan-34"
     ],
-    "policy_ja": "note_tags_jaは著者提供のnote掲載画面からハッシュタグ文字列を読み取れた11件のみ。残る41件に未確認のnoteタグは付けない。search_aliases_ja/enは本文に基づく編集上の検索補助語でありnoteタグではない。real_estate_housingは広い従来カテゴリと重なる追加テーマで、経済記事に含まれる住まいや中国不動産も拾う。",
+    "policy_ja": "note_tags_jaは著者提供のnote掲載画面からハッシュタグ文字列を読み取れた11件のみ。残る記事に未確認のnoteタグは付けない。search_aliases_ja/enは本文に基づく編集上の検索補助語でありnoteタグではない。real_estate_housingは広い従来カテゴリと重なる追加テーマで、経済記事に含まれる住まいや中国不動産も拾う。",
     "policy_en": "note_tags_ja contains exact note-page hashtags only for eleven author-shared originals. For all other entries, no note tag claim. search_aliases are editorial search hints derived from inspected article meaning; Real Estate & Housing is a cross-cutting content category.",
     "tag_taxonomy_version": "v1.0",
-    "tag_category_navigation": "All 53 entries have curated theme_ids under parent categories; 12 entries have independently source-grounded original note_tags_ja from author-supplied published-page evidence. SCAN #45's 10 real note tags are confirmed, distinct from editorial theme tags."
+    "tag_category_navigation": "All 54 entries have curated theme_ids under parent categories; 12 entries have independently source-grounded original note_tags_ja from author-supplied published-page evidence. SCAN #45's 10 real note tags are confirmed, distinct from editorial theme tags."
   },
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",

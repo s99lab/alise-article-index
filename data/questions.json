@@ -1,15 +1,15 @@
 {
   "schema": "alise-question-index-v1",
   "site": "https://s99lab.github.io/alise-article-index/",
-  "updated": "2026-11-05",
-  "description_ja": "A_L_I_S_Eの53件（SCAN45、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #45のnote原文URL・公開日時・実タグは著者共有の公開画面で確認。原文全文はnote。",
-  "description_en": "Bilingual editorial navigation to 53 Japanese note articles (45 SCAN, 6 MEMO and 2 guides). SCAN #45 title, source URL, November 5 2026 at 09:04 JST, and ten original note hashtags are confirmed by author-shared published-page screenshots; full text stays on note.",
+  "updated": "2026-12-21",
+  "description_ja": "A_L_I_S_Eの54件（SCAN46、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #46の原文内容・公開時刻は2026年12月21日に公開検索で確認。記事内の事実主張を独立検証したという意味ではない。原文全文はnote。",
+  "description_en": "Bilingual editorial navigation to 54 Japanese note entries (46 SCAN, 6 MEMO and 2 guides). SCAN #46 original text and December 15 2026 at 11:09 JST publication time were inspected through a public search result; external factual assertions in the article are not independently verified. Full text remains on note.",
   "text_canonical_host": "https://note.com/alise_s99lab",
   "language_note": "English questions and summaries are editorial reading guides, not certified translations of the Japanese full text.",
   "evidence_note": "Checked means the article text or an author-provided copy was inspected for editorial indexing, not that external assertions were independently fact-checked.",
   "counts": {
-    "total": 53,
-    "scan": 45,
+    "total": 54,
+    "scan": 46,
     "memo": 6,
     "guide": 2
   },
@@ -51,6 +51,49 @@
     }
   ],
   "items": [
+    {
+      "id": "scan-46",
+      "kind": "scan",
+      "number": 46,
+      "article_title_ja": "永田町の常識が通用しなくなる日",
+      "published": "2026-12-15",
+      "source_url": "https://note.com/alise_s99lab/n/neddca295388f",
+      "question_ja": "SNSとAIによって政治家の過去の発言や政策判断を市民が比較・検証できるとき、永田町の内側で通用してきた合理性と、政治家に求められる責任はどう変わるのか。",
+      "question_en": "As social media and AI help citizens compare politicians' past statements and policy decisions, how might the incentives within Japanese politics and expectations of political accountability change?",
+      "summary_ja": "消費税減税法の成立を入口に、政党・官僚・支持団体の間で形成されてきた政治の内側の合理性を検討。SNSによる発言の記録・比較と、AIによる公開資料の横断的な読解が、有権者による政策判断の検証を容易にし得ると考察する。一方で、矛盾の発見と政策理解は異なるとして、市民側の判断力と政治家の実行・説明責任の変化を問う。記事中の政策事実は独立検証済みとみなさない。",
+      "summary_en": "Uses the author's discussion of a consumption-tax-reduction law to examine the incentives formed among political parties, officials and interest groups. Considers how social media and AI-assisted reading of public records may make politicians' past statements and policy decisions easier for citizens to compare and evaluate. Distinguishes detecting contradictions from understanding policy, and asks what accountability requires of politicians and voters. The article's policy claims are not independently fact-checked here.",
+      "category_ids": [
+        "society_governance",
+        "media_information",
+        "ai_technology"
+      ],
+      "topics_ja": [
+        "政治制度",
+        "永田町",
+        "政策決定",
+        "消費税減税",
+        "SNS",
+        "AIによる情報分析",
+        "説明責任",
+        "有権者の検証"
+      ],
+      "topics_en": [
+        "Japanese politics",
+        "political incentives",
+        "tax policy",
+        "public records",
+        "social media",
+        "AI-assisted analysis",
+        "accountability",
+        "citizen scrutiny"
+      ],
+      "theme_ids": [
+        "governance_elections",
+        "public_institutions",
+        "attention_social",
+        "tech_infrastructure"
+      ]
+    },
     {
       "id": "scan-45",
       "kind": "scan",
@@ -2118,8 +2161,8 @@
       ]
     }
   ],
-  "search_notes_ja": "全53件に既存7分野と25の編集テーマタグを適用。note正式タグは著者提供の公開画面により12件確認。SCAN #45の10件は2026-11-05のnote掲載画面で確認済み。編集テーマと実タグは別情報として管理する。",
-  "search_notes_en": "All 53 indexed entries have curated editorial theme IDs under seven broad categories. Original note.com hashtags are verified from author-shared published-page evidence for 12 entries, including all ten SCAN #45 tags.",
+  "search_notes_ja": "全54件に既存7分野と25の編集テーマタグを適用。note正式タグは著者提供の公開画面により12件確認。SCAN #45の10件は2026-11-05のnote掲載画面で確認済み。編集テーマと実タグは別情報として管理する。",
+  "search_notes_en": "All 54 indexed entries have curated editorial theme IDs under seven broad categories. Original note.com hashtags are verified from author-shared published-page evidence for 12 entries, including all ten SCAN #45 tags.",
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",
     "parent_categories": [
@@ -2158,7 +2201,7 @@
         "category_id": "ai_technology",
         "ja": "技術基盤・競争",
         "en": "Technology Infrastructure & Competition",
-        "article_count": 11
+        "article_count": 12
       },
       {
         "id": "currency_fx",
@@ -2221,7 +2264,7 @@
         "category_id": "society_governance",
         "ja": "政治・民主主義",
         "en": "Politics & Democracy",
-        "article_count": 7
+        "article_count": 8
       },
       {
         "id": "geopolitics",
@@ -2235,7 +2278,7 @@
         "category_id": "society_governance",
         "ja": "公共制度・社会基盤",
         "en": "Public Institutions & Services",
-        "article_count": 7
+        "article_count": 8
       },
       {
         "id": "law_rights",
@@ -2263,7 +2306,7 @@
         "category_id": "media_information",
         "ja": "SNS・認知・情報操作",
         "en": "Social Media & Attention",
-        "article_count": 6
+        "article_count": 7
       },
       {
         "id": "publishing_content",
@@ -2310,10 +2353,10 @@
     ],
     "note": "Each curated editorial theme tag belongs to one broad category. An article may have multiple themes. Original note hashtags are maintained in note_tags_ja only when verified; these are not interchangeable.",
     "coverage": {
-      "article_count": 53,
-      "assigned": 53,
+      "article_count": 54,
+      "assigned": 54,
       "unassigned": 0
     },
-    "updated": "2026-11-05"
+    "updated": "2026-12-21"
   }
 }
