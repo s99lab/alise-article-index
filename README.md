@@ -8,7 +8,7 @@ A_L_I_S_Eのnote公開記事を、記事番号・タイトル・公開日・テ�
 
 **GitHub内のS. Meta記事を探す・編集する：** [S. Meta研究ポータルの別リポジトリ](https://github.com/s99lab/s99lab.github.io) ／ [S. Meta note記事索引のHTML原本](https://github.com/s99lab/s99lab.github.io/blob/main/smeta-note-index.html)
 
-※ このリポジトリにはA_L_I_S_Eの記事索引を保管しています。S. Metaの12記事は上記の別リポジトリです。
+※ このリポジトリにはA_L_I_S_Eの記事索引を保管しています。S. Metaの記事は上記の別リポジトリです。
 
 **検索エンジン用サイトマップ：** [sitemap.xml](https://s99lab.github.io/alise-article-index/sitemap.xml)
 
@@ -21,7 +21,7 @@ A_L_I_S_Eのnote公開記事を、記事番号・タイトル・公開日・テ�
 - [A_L_I_S_Eとは｜公開目的・読み方・研究との違い](about.html)（[公開ページ](https://s99lab.github.io/alise-article-index/about.html)）
 - [公開記事索引](index.html)
 - [問いから探す：日本語](questions.html)／[English](questions_en.html)
-- [53件の日英・問いデータ](data/questions.json)
+- [55件の日英・問いデータ](data/questions.json)
 - [note原文](https://note.com/alise_s99lab)
 
 **S. Metaとの区別：** [S. Meta Research Archives](https://s99lab.github.io/) は研究成果・概念を検証可能な形で公開する研究アーカイブです。[S. Metaのnote](https://note.com/s99lab) はその研究を分かりやすく伝え、背景の問いや思いを綴る場所です。A_L_I_S_Eは論文の単純な言い換えではなく、Universal OSを通した独立の構造分析メディアです。
@@ -30,24 +30,31 @@ A_L_I_S_Eのnote公開記事を、記事番号・タイトル・公開日・テ�
 
 ---
 
-## 公開記事アーカイブ｜分類と収録範囲（2026-12-15）
+## 公開記事アーカイブ｜分類と収録範囲（2026-12-23）
 
 SCAN（構造分析記事）とMEMO（短編考察）は独立した番号系列であり、プロフィールと読書ガイドを各1記事収録しています。記事本文の正本はnoteです。
 
-**収録済みの原文URLは計54本**：SCAN #01〜#46（46本）、MEMO #01〜#06（6本）、独立案内2本。#45のURLは著者提供、2026年11月5日09:04 JSTの正式公開時刻とnoteタグ10件は、著者提供の公開ページの画像で確認しました。記事の問いと要約はDrive内の著者本文控えを参照。公開後全文との独立した比較は未実施です。原文の正本はnoteです。
+**収録済みの原文URLは計55本**：SCAN #01〜#47（47本）、MEMO #01〜#06（6本）、独立案内2本。#45のURLは著者提供、2026年11月5日09:04 JSTの正式公開時刻とnoteタグ10件は、著者提供の公開ページの画像で確認しました。記事の問いと要約はDrive内の著者本文控えを参照。公開後全文との独立した比較は未実施です。原文の正本はnoteです。
 
 - [公開記事索引](index.html)：記事は新着順、種別はすべて／SCAN／MEMOの切替、番号・タイトル検索
-- [問いから探す（日英）](questions.html)（[English](questions_en.html)）：7分類×53件の原文URL・著者本文控えに基づく問い、説明、テーマ・記事種別による絞り込み
-- [機械可読の問いデータ](data/questions.json)：53件の日英の問いと短い編集要約、分類、関連語・原文URL
+- [問いから探す（日英）](questions.html)（[English](questions_en.html)）：7分類×55件の原文URL・著者本文控えに基づく問い、説明、テーマ・記事種別による絞り込み
+- [機械可読の問いデータ](data/questions.json)：55件の日英の問いと短い編集要約、分類、関連語・原文URL
 - [機械可読メタデータ](data/articles.json)：種別、番号、公開日、原文URL、確認状態
 - [note記事一覧](https://note.com/alise_s99lab)：本文の正式掲載先。GitHubには本文を転載しません
 - [プロフィール「A_L_I_S_E（アライズ）を起動しました」](https://note.com/alise_s99lab/n/n1abf7de120f8)
 - [読書ガイド「はじめてのA_L_I_S_E｜まず読んでほしい5本」](https://note.com/alise_s99lab/n/n14c398e27452)
 
-### 新着 SCAN #46（2026-12-15 著者公開報告）
+### 新着 SCAN #47（2026-12-23）
 
-- 索引表示：**永田町の常識が通用しなくなる日**。著者共有URL：https://note.com/alise_s99lab/n/neddca295388f。
-- 正式公開タイトル・時刻・本文・実タグは未照合。問い索引は既存53件を維持し、本文確認後に追加する。
+- 正式公開タイトル：**報道には、温度差がある。｜A_L_I_S_E scan #47**。索引表示は「報道には、温度差がある。」。
+- note原文：https://note.com/alise_s99lab/n/n7fdd5d0a2cd0（2026年12月23日21:28 JST公開）。公開原文を取得し、正式題・日時・本文・noteタグ11件を確認。
+- 政治家の追及とメディアの編集判断が相互に影響するとき、事件の重大性と社会が感じる重要度の隔たりを、私たちはどう検証できるのか。
+- 編集テーマ：報道・メディア、政治・民主主義、法・権利・責任。note掲載タグは編集分類とは別に管理。
+- 記事内の数値・発言は索引登録時の独立検証対象外。全文正本はnote。
+
+### 前号 SCAN #46（2026-12-15）
+
+- 索引表示：**永田町の常識が通用しなくなる日**。note原文：https://note.com/alise_s99lab/n/neddca295388f（2026年12月15日11:09 JST公開）。公開原文・日時・13件のnoteタグを確認済み。問い索引・内部管理台帳・RSSを同期済み。
 
 ### 前号 SCAN #45（2026-11-05）
 
@@ -78,8 +85,8 @@ SCAN（構造分析記事）とMEMO（短編考察）は独立した番号系列
 
 ### 収録範囲と保守
 
-- SCAN #01〜#46、MEMO #01〜#06、案内2本の計54件のURLを登録。#46は著者共有URLによる暫定メタデータ登録。#45の掲載時刻（2026年11月5日09:04）とnote正式ハッシュタグ10件は著者提供の公開ページ画像で確認済み。記事要約の基礎は著者本文控え。案内記事に取り上げられた5本は重複登録しません。
-- SCAN #47以降、MEMO #07以降など新着記事は公開確認後に追加してください。noteとGitHubは自動同期ではありません。
+- SCAN #01〜#47、MEMO #01〜#06、案内2本の計55件のURLを登録。#46・#47は公開原文・日時・タグを確認済み。#45の掲載時刻（2026年11月5日09:04）とnote正式ハッシュタグ10件は著者提供の公開ページ画像で確認済み。記事要約の基礎は著者本文控え。案内記事に取り上げられた5本は重複登録しません。
+- SCAN #48以降、MEMO #07以降など新着記事は公開確認後に追加してください。noteとGitHubは自動同期ではありません。
 - 初回Pilot5記事（SCAN #13/#14/#15/#16/#18）の原文URL・公開メタデータを保持しています。
 
 ### Pilot v0.1（履歴）
@@ -114,7 +121,7 @@ GitHubのこのリポジトリの **Settings → Pages → Build and deployment 
 
 - このリポジトリのGitHub Pages（上記公開サイト）が検索対象となるHTMLの正本です。
 - `sitemap.xml` は **記事索引トップ、公開目的、問いから探すの各日英2ページ、計6 URL** を示します。外部ドメインのnote記事URLはサイトマップに混入させず、HTML内のリンクと構造化データで案内します。
-- `index.html` と `questions.html` および各英語版にcanonical URLとschema.orgの `CollectionPage / ItemList / Article` を設定しています。問いのページには本文根拠のある53件の案内を静的HTMLで収録（JavaScript不要で読める）し、ブラウザではキーワード・分類・種別で絞り込みできます。全文記事の正本はnoteに残ります。
+- `index.html` と `questions.html` および各英語版にcanonical URLとschema.orgの `CollectionPage / ItemList / Article` を設定しています。問いのページには本文根拠のある55件の案内を静的HTMLで収録（JavaScript不要で読める）し、ブラウザではキーワード・分類・種別で絞り込みできます。全文記事の正本はnoteに残ります。
 - サイトマップの存在は、Search Consoleへの送信やGoogle検索への登録完了を意味しません。所有者がURL検査とサイトマップ送信結果を確認する必要があります。
 - `s99lab.github.io` ホスト全体のrobots.txtは既存の研究ポータル側が管理します。プロジェクト配下にrobots.txtを置いてもホスト全体のrobots制御にはなりません。
 - note本文や新号の更新は自動同期ではありません。新記事を追加する際は `index.html`・`data/articles.json`・JSON-LDの一致を検査し、サイトマップにはこのドメインの公開URLのみを記載します。

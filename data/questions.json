@@ -1,15 +1,15 @@
 {
   "schema": "alise-question-index-v1",
   "site": "https://s99lab.github.io/alise-article-index/",
-  "updated": "2026-12-21",
-  "description_ja": "A_L_I_S_Eの54件（SCAN46、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #46の原文内容・公開時刻は2026年12月21日に公開検索で確認。記事内の事実主張を独立検証したという意味ではない。原文全文はnote。",
-  "description_en": "Bilingual editorial navigation to 54 Japanese note entries (46 SCAN, 6 MEMO and 2 guides). SCAN #46 original text and December 15 2026 at 11:09 JST publication time were inspected through a public search result; external factual assertions in the article are not independently verified. Full text remains on note.",
+  "updated": "2026-12-23",
+  "description_ja": "A_L_I_S_Eの55件（SCAN47、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #46・#47の公開原文・日時・noteタグを確認済み。記事内の事実主張を独立検証したという意味ではない。原文全文はnote。",
+  "description_en": "Bilingual editorial navigation to 55 Japanese note entries (47 SCAN, 6 MEMO and 2 guides). SCAN #46 and #47 published text, timestamps and original note hashtags were inspected via public note results. Article assertions are not independently fact-checked. Full text remains on note.",
   "text_canonical_host": "https://note.com/alise_s99lab",
   "language_note": "English questions and summaries are editorial reading guides, not certified translations of the Japanese full text.",
   "evidence_note": "Checked means the article text or an author-provided copy was inspected for editorial indexing, not that external assertions were independently fact-checked.",
   "counts": {
-    "total": 54,
-    "scan": 46,
+    "total": 55,
+    "scan": 47,
     "memo": 6,
     "guide": 2
   },
@@ -52,6 +52,60 @@
   ],
   "items": [
     {
+      "id": "scan-47",
+      "kind": "scan",
+      "number": 47,
+      "article_title_ja": "報道には、温度差がある。",
+      "published": "2026-12-23",
+      "source_url": "https://note.com/alise_s99lab/n/n7fdd5d0a2cd0",
+      "question_ja": "政治家の追及とメディアの編集判断が相互に影響するとき、事件の重大性と社会が感じる重要度の隔たりを、私たちはどう検証できるのか。",
+      "question_en": "When political scrutiny and editorial decisions reinforce each other, how can readers assess the gap between the gravity of an event and the prominence it receives?",
+      "summary_ja": "二つの死亡事案をめぐるテレビの報道時間と政治家の発言を比較し、報道条件の違いにも留意しながら、政治的関心と編集判断が社会の問題認識を増幅する仕組みを考察する。報道対象の選択や追及の程度について、メディア自身の説明責任を問う。記事の引用数値・個別発言は索引登録時に独立検証していない。",
+      "summary_en": "Compares television coverage time and political responses to two fatal incidents, noting differences in reporting conditions. Examines how political attention and editorial choices may reinforce one another and shape public perceptions of importance. Asks how news outlets can account for their own selection and scrutiny. Cited figures and individual statements are not independently fact-checked in this index.",
+      "category_ids": [
+        "media_information",
+        "society_governance"
+      ],
+      "topics_ja": [
+        "報道量",
+        "編集判断",
+        "政治的関心",
+        "テレビニュース",
+        "説明責任",
+        "放送倫理",
+        "自衛隊",
+        "辺野古"
+      ],
+      "topics_en": [
+        "coverage time",
+        "editorial judgment",
+        "political attention",
+        "television news",
+        "accountability",
+        "broadcast ethics",
+        "Japan Self-Defense Forces",
+        "Henoko"
+      ],
+      "theme_ids": [
+        "news_editorial",
+        "governance_elections",
+        "law_rights"
+      ],
+      "note_tags_ja": [
+        "メディア",
+        "民主主義",
+        "自衛隊",
+        "報道",
+        "構造分析",
+        "日本政治",
+        "辺野古",
+        "報道の自由",
+        "ワイドショー",
+        "ALISE",
+        "報道の偏り"
+      ]
+    },
+    {
       "id": "scan-46",
       "kind": "scan",
       "number": 46,
@@ -92,6 +146,21 @@
         "public_institutions",
         "attention_social",
         "tech_infrastructure"
+      ],
+      "note_tags_ja": [
+        "AI",
+        "生成AI",
+        "SNS",
+        "政治",
+        "民主主義",
+        "社会構造",
+        "財務省",
+        "消費税減税",
+        "情報社会",
+        "永田町",
+        "ALISE",
+        "ポスト知識社会",
+        "s99Lab"
       ]
     },
     {
@@ -2161,8 +2230,8 @@
       ]
     }
   ],
-  "search_notes_ja": "全54件に既存7分野と25の編集テーマタグを適用。note正式タグは著者提供の公開画面により12件確認。SCAN #45の10件は2026-11-05のnote掲載画面で確認済み。編集テーマと実タグは別情報として管理する。",
-  "search_notes_en": "All 54 indexed entries have curated editorial theme IDs under seven broad categories. Original note.com hashtags are verified from author-shared published-page evidence for 12 entries, including all ten SCAN #45 tags.",
+  "search_notes_ja": "全55件に既存7分野と25の編集テーマタグを適用。note正式タグは公開原文または著者提供の公開画面により14件確認。編集テーマと実タグは別情報として管理する。",
+  "search_notes_en": "All 55 indexed entries have curated editorial theme IDs under seven broad categories. Original note hashtags are verified for 14 entries using retrieved published pages or author-shared published-page evidence.",
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",
     "parent_categories": [
@@ -2264,7 +2333,7 @@
         "category_id": "society_governance",
         "ja": "政治・民主主義",
         "en": "Politics & Democracy",
-        "article_count": 8
+        "article_count": 9
       },
       {
         "id": "geopolitics",
@@ -2285,7 +2354,7 @@
         "category_id": "society_governance",
         "ja": "法・権利・責任",
         "en": "Law, Rights & Accountability",
-        "article_count": 9
+        "article_count": 10
       },
       {
         "id": "social_trust",
@@ -2299,7 +2368,7 @@
         "category_id": "media_information",
         "ja": "報道・メディア",
         "en": "News & Media",
-        "article_count": 5
+        "article_count": 6
       },
       {
         "id": "attention_social",
@@ -2353,10 +2422,10 @@
     ],
     "note": "Each curated editorial theme tag belongs to one broad category. An article may have multiple themes. Original note hashtags are maintained in note_tags_ja only when verified; these are not interchangeable.",
     "coverage": {
-      "article_count": 54,
-      "assigned": 54,
+      "article_count": 55,
+      "assigned": 55,
       "unassigned": 0
     },
-    "updated": "2026-12-21"
+    "updated": "2026-12-23"
   }
 }

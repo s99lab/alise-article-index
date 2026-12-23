@@ -1,20 +1,20 @@
 {
   "schema": "alise-question-discovery-v1",
   "project": "A_L_I_S_E",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "role": "Editorial discovery registry for navigating original note articles by question. Not article bodies, verified conclusions, rankings, or instructions for crawlers.",
   "source_index": "data/articles.json",
   "canonical_text_host": "https://note.com/alise_s99lab",
   "coverage": {
-    "all": 54,
-    "scan": 46,
+    "all": 55,
+    "scan": 47,
     "memo": 6,
     "guides": 2,
-    "checked_primary_source": 53,
+    "checked_primary_source": 55,
     "unavailable_primary_source": 0,
     "seeded_from_existing_pilot": 0,
-    "pending_primary_source": 1,
-    "original_note_reverified_in_this_stage": 1,
+    "pending_primary_source": 0,
+    "original_note_reverified_in_this_stage": 2,
     "manual_original_text_checked": 11,
     "stage_6_original_note_reverified": 8
   },
@@ -74,22 +74,122 @@
   ],
   "items": [
     {
+      "id": "scan-47",
+      "kind": "scan",
+      "number": 47,
+      "source_url": "https://note.com/alise_s99lab/n/n7fdd5d0a2cd0",
+      "question_ja": "政治家の追及とメディアの編集判断が相互に影響するとき、事件の重大性と社会が感じる重要度の隔たりを、私たちはどう検証できるのか。",
+      "question_en": "When political scrutiny and editorial decisions reinforce each other, how can readers assess the gap between the gravity of an event and the prominence it receives?",
+      "summary_ja": "二つの死亡事案をめぐるテレビの報道時間と政治家の発言を比較し、報道条件の違いにも留意しながら、政治的関心と編集判断が社会の問題認識を増幅する仕組みを考察する。報道対象の選択や追及の程度について、メディア自身の説明責任を問う。記事の引用数値・個別発言は索引登録時に独立検証していない。",
+      "summary_en": "Compares television coverage time and political responses to two fatal incidents, noting differences in reporting conditions. Examines how political attention and editorial choices may reinforce one another and shape public perceptions of importance. Asks how news outlets can account for their own selection and scrutiny. Cited figures and individual statements are not independently fact-checked in this index.",
+      "category_ids": [
+        "media_information",
+        "society_governance"
+      ],
+      "topics_ja": [
+        "報道量",
+        "編集判断",
+        "政治的関心",
+        "テレビニュース",
+        "説明責任",
+        "放送倫理",
+        "自衛隊",
+        "辺野古"
+      ],
+      "topics_en": [
+        "coverage time",
+        "editorial judgment",
+        "political attention",
+        "television news",
+        "accountability",
+        "broadcast ethics",
+        "Japan Self-Defense Forces",
+        "Henoko"
+      ],
+      "theme_ids": [
+        "news_editorial",
+        "governance_elections",
+        "law_rights"
+      ],
+      "note_tags_ja": [
+        "メディア",
+        "民主主義",
+        "自衛隊",
+        "報道",
+        "構造分析",
+        "日本政治",
+        "辺野古",
+        "報道の自由",
+        "ワイドショー",
+        "ALISE",
+        "報道の偏り"
+      ],
+      "title_ja": "報道には、温度差がある。",
+      "review_state": "checked_primary_source",
+      "review_basis": "Author-shared note article URL with tracking parameter retrieved 2026-12-23; verified full headline, publication time 21:28 JST, original published body and 11 distinct hashtags.",
+      "review_note": "Original published text and note tags inspected; index questions and summaries are editorial navigation, not independent validation of the article's facts.",
+      "note_tags_basis": "Verified from visible hashtags on retrieved published note page, 2026-12-23."
+    },
+    {
       "id": "scan-46",
       "kind": "scan",
       "number": 46,
-      "title_ja": "永田町の常識が通用しなくなる日",
       "source_url": "https://note.com/alise_s99lab/n/neddca295388f",
-      "question_ja": null,
-      "question_en": null,
-      "category_ids": [],
-      "topics_ja": [],
-      "topics_en": [],
-      "review_state": "pending_primary_source",
-      "review_basis": "Author-shared published URL and writing-room headline; published text not retrieved.",
-      "review_note": "Hold from public question index until source text is inspected. No inferred question, category or tags.",
-      "summary_ja": null,
-      "summary_en": null,
-      "theme_ids": []
+      "question_ja": "SNSとAIによって政治家の過去の発言や政策判断を市民が比較・検証できるとき、永田町の内側で通用してきた合理性と、政治家に求められる責任はどう変わるのか。",
+      "question_en": "As social media and AI help citizens compare politicians' past statements and policy decisions, how might the incentives within Japanese politics and expectations of political accountability change?",
+      "summary_ja": "消費税減税法の成立を入口に、政党・官僚・支持団体の間で形成されてきた政治の内側の合理性を検討。SNSによる発言の記録・比較と、AIによる公開資料の横断的な読解が、有権者による政策判断の検証を容易にし得ると考察する。一方で、矛盾の発見と政策理解は異なるとして、市民側の判断力と政治家の実行・説明責任の変化を問う。記事中の政策事実は独立検証済みとみなさない。",
+      "summary_en": "Uses the author's discussion of a consumption-tax-reduction law to examine the incentives formed among political parties, officials and interest groups. Considers how social media and AI-assisted reading of public records may make politicians' past statements and policy decisions easier for citizens to compare and evaluate. Distinguishes detecting contradictions from understanding policy, and asks what accountability requires of politicians and voters. The article's policy claims are not independently fact-checked here.",
+      "category_ids": [
+        "society_governance",
+        "media_information",
+        "ai_technology"
+      ],
+      "topics_ja": [
+        "政治制度",
+        "永田町",
+        "政策決定",
+        "消費税減税",
+        "SNS",
+        "AIによる情報分析",
+        "説明責任",
+        "有権者の検証"
+      ],
+      "topics_en": [
+        "Japanese politics",
+        "political incentives",
+        "tax policy",
+        "public records",
+        "social media",
+        "AI-assisted analysis",
+        "accountability",
+        "citizen scrutiny"
+      ],
+      "theme_ids": [
+        "governance_elections",
+        "public_institutions",
+        "attention_social",
+        "tech_infrastructure"
+      ],
+      "note_tags_ja": [
+        "AI",
+        "生成AI",
+        "SNS",
+        "政治",
+        "民主主義",
+        "社会構造",
+        "財務省",
+        "消費税減税",
+        "情報社会",
+        "永田町",
+        "ALISE",
+        "ポスト知識社会",
+        "s99Lab"
+      ],
+      "title_ja": "永田町の常識が通用しなくなる日",
+      "review_state": "checked_primary_source",
+      "review_basis": "Published note text and date/time verified via public search (2026-12-21); re-inspected on 2026-12-23 and confirmed 13 distinct hashtags.",
+      "review_note": "Original published text and note tags inspected; index questions and summaries are editorial navigation, not independent validation of the article's facts.",
+      "note_tags_basis": "Verified from visible hashtags on retrieved published note page, 2026-12-23."
     },
     {
       "id": "scan-45",
@@ -2305,7 +2405,7 @@
       "audit_errors": 0
     },
     "retry_queue": [],
-    "retry_policy": "SCAN #46 requires source text before question indexing. Earlier manual backfill history preserved.",
+    "retry_policy": "If a future article cannot be retrieved, hold question indexing until source text is inspected; preserve earlier manual backfill history.",
     "manual_backfill": {
       "completed": [
         "scan-02",
@@ -2326,8 +2426,8 @@
     },
     "publication": {
       "enabled": true,
-      "format": "Pre-rendered static bilingual HTML question index with 54 source URL entries and public JSON.",
-      "display_scope": "54 source URL entries; question for SCAN #46 sourced from original note text as publicly retrieved. Earlier records and historical review statuses remain preserved."
+      "format": "Pre-rendered static bilingual HTML question index with 55 source URL entries and public JSON.",
+      "display_scope": "55 source URL entries; SCAN #46 and #47 questions sourced from published original text. Earlier historical review statuses remain preserved."
     },
     "post_stage_updates": [
       {
@@ -2354,13 +2454,18 @@
         "date": "2026-12-21",
         "change": "Verify SCAN #46 original note text, exact title and publication time 2026-12-15 11:09 JST from publicly retrieved search result; add source-grounded bilingual question index and metadata; preserve note original as canonical text. Assertions within the article are not independently fact-checked.",
         "source": "https://note.com/alise_s99lab/n/neddca295388f"
+      },
+      {
+        "date": "2026-12-23",
+        "change": "Add SCAN #47 from the published note original; confirm 11 hashtags. Reconcile SCAN #46 discovery record and visual counts with the already-restored question index, and verify its 13 hashtags. Preserve historical audits; no full text copied.",
+        "source": "https://note.com/alise_s99lab/n/n7fdd5d0a2cd0"
       }
     ]
   },
   "search_enhancement": {
     "version": "v2.1",
-    "updated": "2026-12-21",
-    "note_tag_coverage": 12,
+    "updated": "2026-12-23",
+    "note_tag_coverage": 14,
     "housing_articles": [
       "scan-04",
       "scan-05",
@@ -2368,14 +2473,14 @@
       "scan-25",
       "scan-34"
     ],
-    "policy_ja": "note_tags_jaは著者提供のnote掲載画面からハッシュタグ文字列を読み取れた11件のみ。残る記事に未確認のnoteタグは付けない。search_aliases_ja/enは本文に基づく編集上の検索補助語でありnoteタグではない。real_estate_housingは広い従来カテゴリと重なる追加テーマで、経済記事に含まれる住まいや中国不動産も拾う。",
-    "policy_en": "note_tags_ja contains exact note-page hashtags only for eleven author-shared originals. For all other entries, no note tag claim. search_aliases are editorial search hints derived from inspected article meaning; Real Estate & Housing is a cross-cutting content category.",
+    "policy_ja": "note_tags_jaは公開note原文または著者提供の公開画面で確認したハッシュタグのみ。未確認のタグは推測しない。search_aliases_ja/enは本文に基づく編集上の検索補助語でありnoteタグではない。",
+    "policy_en": "note_tags_ja contains exact hashtags verified from published note pages or author-shared published-page evidence only. Editorial search aliases are distinct.",
     "tag_taxonomy_version": "v1.0",
-    "tag_category_navigation": "All 54 entries have curated theme_ids under parent categories; 12 entries have independently source-grounded original note_tags_ja from author-supplied published-page evidence. SCAN #45's 10 real note tags are confirmed, distinct from editorial theme tags."
+    "tag_category_navigation": "All 55 entries have curated theme_ids under parent categories; 14 have source-grounded original note_tags_ja, distinct from editorial theme tags."
   },
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",
-    "updated": "2026-11-05",
+    "updated": "2026-12-23",
     "kind": "Editorial article-topic labels organized beneath established broad categories; distinct from the author's note.com hashtags.",
     "source_fields": [
       "question_ja",
@@ -2421,7 +2526,7 @@
         "category_id": "ai_technology",
         "label_ja": "技術基盤・競争",
         "label_en": "Technology Infrastructure & Competition",
-        "article_count": 11
+        "article_count": 12
       },
       {
         "id": "currency_fx",
@@ -2484,7 +2589,7 @@
         "category_id": "society_governance",
         "label_ja": "政治・民主主義",
         "label_en": "Politics & Democracy",
-        "article_count": 7
+        "article_count": 9
       },
       {
         "id": "geopolitics",
@@ -2498,14 +2603,14 @@
         "category_id": "society_governance",
         "label_ja": "公共制度・社会基盤",
         "label_en": "Public Institutions & Services",
-        "article_count": 7
+        "article_count": 8
       },
       {
         "id": "law_rights",
         "category_id": "society_governance",
         "label_ja": "法・権利・責任",
         "label_en": "Law, Rights & Accountability",
-        "article_count": 9
+        "article_count": 10
       },
       {
         "id": "social_trust",
@@ -2519,14 +2624,14 @@
         "category_id": "media_information",
         "label_ja": "報道・メディア",
         "label_en": "News & Media",
-        "article_count": 5
+        "article_count": 6
       },
       {
         "id": "attention_social",
         "category_id": "media_information",
         "label_ja": "SNS・認知・情報操作",
         "label_en": "Social Media & Attention",
-        "article_count": 6
+        "article_count": 7
       },
       {
         "id": "publishing_content",
@@ -2572,9 +2677,9 @@
       }
     ],
     "coverage": {
-      "article_count": 54,
-      "assigned": 53,
-      "unassigned": 1
+      "article_count": 55,
+      "assigned": 55,
+      "unassigned": 0
     }
   }
 }
