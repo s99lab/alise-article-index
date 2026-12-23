@@ -1,9 +1,9 @@
 {
   "collection": "A_L_I_S_E scan",
   "source": "https://note.com/alise_s99lab",
-  "status": "54-indexed-note-links-author-and-public-sources-2026-12-15",
-  "index_updated": "2026-12-15",
-  "note": "54 unique note article URLs: 46 SCAN, 6 MEMO, two guides. SCAN #46 author-reported publication and URL; headline from writing-room record. Exact published title, timestamp, body and tags pending. Earlier records preserved; #45 header/time/tags confirmed from author screenshots.",
+  "status": "55-indexed-note-links-author-and-public-sources-2026-12-23",
+  "index_updated": "2026-12-23",
+  "note": "55 unique note article URLs: 47 SCAN, 6 MEMO and two guides. SCAN #46 and #47 published title, time, text and note tags checked through publicly retrieved note pages. #45 full body comparison still pending; earlier records preserved.",
   "guides": [
     {
       "key": "launch",
@@ -29,6 +29,18 @@
   "articles": [
     {
       "type": "scan",
+      "number": 47,
+      "title": "報道には、温度差がある。",
+      "published": "2026-12-23",
+      "time_jst": "21:28",
+      "url": "https://note.com/alise_s99lab/n/n7fdd5d0a2cd0",
+      "topic": "SCAN",
+      "summary": null,
+      "tags": [],
+      "verification": "Published note page inspected through author-shared URL with share parameter on 2026-12-23; exact full headline, 21:28 JST publication time, body and 11 original note hashtags confirmed. Canonical index URL omits share tracking parameter. Article assertions not independently fact-checked."
+    },
+    {
+      "type": "scan",
       "number": 46,
       "title": "永田町の常識が通用しなくなる日",
       "published": "2026-12-15",
@@ -37,7 +49,7 @@
       "topic": "SCAN",
       "summary": null,
       "tags": [],
-      "verification": "Published note original inspected via public search on 2026-12-21; title and posting time 2026-12-15 11:09 JST verified. Editorial questions and summary grounded in original text; article assertions not independently fact-checked. Original note hashtags not verified."
+      "verification": "Published note page inspected via public search on 2026-12-21 and 2026-12-23; original headline, 2026-12-15 11:09 JST time, body and 13 note hashtags confirmed. Article assertions not independently fact-checked."
     },
     {
       "type": "scan",
@@ -685,10 +697,9 @@
     "guide_links": 0,
     "undated_confirmed_scan": [],
     "undated_memo": [],
-    "future_new_issues": "SCAN #46 source URL supplied by author; exact note headline, timestamp, body and published tags pending. Question index remains 53 until text is inspected. #45 full published body comparison remains outstanding.",
+    "future_new_issues": "For future new issues, inspect the original title, publication time, text and note tags before publishing synchronized indexes. SCAN #45 full published body comparison remains outstanding.",
     "latest_scan_requires_note_original_check": [
-      45,
-      46
+      45
     ]
   }
 }
