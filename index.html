@@ -58,7 +58,7 @@ input{background:var(--paper);border:1px solid #b9c4c0;border-radius:5px;font-si
 footer{border-top:1px solid var(--line);padding:32px 0 50px;font-size:12px;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 [hidden]{display:none!important}
-@media(max-width:700px){.wrap{padding:0 20px}.hero{padding:55px 0 38px}.entry{grid-template-columns:68px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:12px;row-gap:7px;padding:16px 14px;min-height:0}.entry-top{grid-column:1;grid-row:1/span 3}.number{font-size:15px}.topic{font-size:10px;padding:2px 6px}.entry h2{grid-column:2;grid-row:1;font-size:16px}.summary{grid-column:2;grid-row:2}.entry-bottom{grid-column:2;grid-row:3;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;text-align:left;white-space:normal;flex-wrap:wrap}input{width:100%}.tools{align-items:stretch}}
+@media(max-width:700px){.wrap{padding:0 20px}.hero{padding:55px 0 38px}.entry{grid-template-columns:max-content minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:12px;row-gap:7px;padding:16px 14px;min-height:0}.entry-top{grid-column:1;grid-row:1/span 3}.number{font-size:15px}.topic{font-size:10px;padding:2px 6px}.entry h2{grid-column:2;grid-row:1;font-size:16px}.summary{grid-column:2;grid-row:2}.entry-bottom{grid-column:2;grid-row:3;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;text-align:left;white-space:normal;flex-wrap:wrap}input{width:100%}.tools{align-items:stretch}}
 
 .mastnav{display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 .mastnav a{text-decoration:none}.mastnav a:hover{text-decoration:underline}
@@ -68,11 +68,22 @@ footer{border-top:1px solid var(--line);padding:32px 0 50px;font-size:12px;color
 @media(max-width:700px){.mastnav{gap:14px}.mission{grid-template-columns:1fr;gap:18px}}
 .guides{padding:34px 0 18px;border-bottom:1px solid var(--line)}.guides h2{margin:0 0 6px;font-size:24px}.guides>p{font-size:13px;color:var(--muted)}.guide-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}.guide{display:flex;flex-direction:column;gap:5px;padding:18px 20px;border:1px solid var(--line);background:var(--paper)}.guide strong{font-size:14px}.guide span{font-size:12px;color:var(--muted)}.guidenote a{text-underline-offset:4px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:-4px 0 30px}.filterbtn{font:inherit;font-size:13px;padding:8px 16px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px;cursor:pointer}.filterbtn[aria-pressed="true"]{border-color:var(--gold);color:#744b1c;background:#fff1d8;font-weight:700}.filterbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media(max-width:700px){.guide-list{grid-template-columns:1fr}}
 .discover-cta{display:flex;justify-content:space-between;align-items:center;gap:26px;border-bottom:1px solid var(--line);padding:32px 0 36px}.discover-cta h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(23px,3.5vw,34px);line-height:1.5;margin:7px 0 9px;font-weight:600}.discover-cta p{margin:0;color:var(--muted);font-size:13px}.discover-link{background:var(--ink);color:#fffefa;text-decoration:none;font-size:15px;font-weight:700;padding:18px 24px;min-width:175px;border-radius:3px;display:block;text-align:center}.discover-link:hover{background:#274653}.discover-link small{display:block;font-weight:400;font-size:11px;opacity:.85;margin-top:3px}@media(max-width:700px){.discover-cta{flex-direction:column;align-items:flex-start}.discover-link{width:100%}}
+
+.entry .english-title{grid-column:2;grid-row:2}
+.entry .english-title + .summary{grid-column:2;grid-row:3}
+@media(min-width:481px) and (max-width:700px){.entry:has(.english-title + .summary) .entry-bottom{grid-row:4}}
+@media(max-width:480px){
+  .entry{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+  .entry-top{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .entry h2,.entry .english-title{overflow-wrap:anywhere}
+  .entry .english-title{margin:0!important}
+  .entry-bottom{margin-top:4px}
+}
 </style>
 <script src="/assets/js/s99lab-analytics.js?v=587208f" defer></script>
 </head>
 <body>
-<header><div class="wrap mast"><a class="brand" href="./">A_L_I_S_E</a><nav class="mastnav" aria-label="主要ページと関連サイト"><a href="questions.html">問いから探す</a><a href="about.html">A_L_I_S_Eとは</a><a href="https://s99lab.github.io/smeta-note-index.html">S. Meta記事索引 →</a><a href="https://s99lab.github.io/index_ja.html">S. Meta研究ポータル</a><a href="https://note.com/alise_s99lab" target="_blank" rel="noopener noreferrer">noteの原文 ↗</a><a href="index_en.html" lang="en" hreflang="en">English</a></nav></div></header>
+<header><div class="wrap mast"><a class="brand" href="./">A_L_I_S_E</a><nav class="mastnav" aria-label="主要ページと関連サイト"><a href="questions.html">問いから探す</a><a href="about.html">A_L_I_S_Eとは</a><a href="https://s99lab.github.io/smeta-note-index.html">S. Meta記事索引 →</a><a href="https://s99lab.github.io/index_ja.html">s99Lab 研究ポータル</a><a href="https://note.com/alise_s99lab" target="_blank" rel="noopener noreferrer">noteの原文 ↗</a><a href="index_en.html" lang="en" hreflang="en">English</a></nav></div></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">PUBLIC ARTICLE INDEX / NOTE ARCHIVE</div><h1>見つけられる、<br>言葉の記録。</h1>
 <p class="intro">A_L_I_S_Eは、人間とAIの協働の境界面から発展したUniversal OSを通して、政治・経済・社会・技術・人間行動の背後にある構造を読み解くメディアです。公開記事は、その分析を読者と共有し、現実世界で試していく継続的な実践でもあります。</p>
@@ -80,7 +91,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 50px;font-size:12px;color
 <section class="mission wrap" aria-label="媒体の目的"><div><strong>世界の見方を変える</strong><p>出来事の表面だけでなく、背後にある構造を考える。</p></div><div><strong>分析の可能性を試す</strong><p>Universal OSを現実のさまざまな題材に当て、問いと限界を開いておく。</p></div></section>
 <section class="discover-cta" aria-labelledby="discover-title"><div><div class="eyebrow">DISCOVER BY QUESTION</div><h2 id="discover-title">探しているのは、<br>記事ではなく問いかもしれない。</h2><p>AI、人間、お金、政治、暮らし。原文に基づく55の問いから、気になる構造を見つける。</p></div><a class="discover-link" href="questions.html">問いから探す <span aria-hidden="true">↗</span><small>全55件・7つの分野</small></a></section>
 <section class="guides" aria-label="はじめての方へ"><h2>はじめての方へ</h2><p>媒体を紹介するプロフィール記事と、読書ガイド記事。どちらもnote原文へ直接リンクしています。</p><div class="guide-list"><div class="guide"><strong>プロフィール記事｜<a href="https://note.com/alise_s99lab/n/n1abf7de120f8" target="_blank" rel="noopener noreferrer">A_L_I_S_E（アライズ）を起動しました ↗</a></strong><span>2026.06.24 公開｜note原文</span></div><div class="guide"><strong>読書ガイド記事｜<a href="https://note.com/alise_s99lab/n/n14c398e27452" target="_blank" rel="noopener noreferrer">はじめてのA_L_I_S_E｜まず読んでほしい5本 ↗</a></strong><span>2026.07.27 公開｜note原文</span></div></div><p class="guidenote"><a href="https://note.com/alise_s99lab" target="_blank" rel="noopener noreferrer">A_L_I_S_Eのnote記事一覧を見る ↗</a>（本文の正本はnoteです）</p></section>
-<section class="tools" aria-label="索引の検索"><div class="count"><span id="count">53</span> ARTICLES <small>53件の構造分析記事（SCAN47・MEMO6）／別途、案内2記事</small></div><input id="filter" type="search" aria-label="記事番号、タイトル、テーマで検索" placeholder="記事番号・タイトル・テーマで検索" autocomplete="off"></section>
+<section class="tools" aria-label="索引の検索"><div class="count"><span id="count">53</span> ARTICLES <small>53件の構造分析記事（SCAN47・MEMO6）／別途、案内2記事</small></div><input id="filter" type="search" aria-label="記事番号、タイトル、テーマで検索" placeholder="記事番号・題名・テーマ" autocomplete="off"></section>
 <div class="filters" role="group" aria-label="記事種別で絞り込む"><button type="button" class="filterbtn" data-filter-kind="all" aria-pressed="true">すべて</button><button type="button" class="filterbtn" data-filter-kind="scan" aria-pressed="false">SCAN</button><button type="button" class="filterbtn" data-filter-kind="memo" aria-pressed="false">MEMO</button></div>
 <div class="grouphead"><h2>公開記事｜SCAN47本・MEMO6本</h2><p>新着順。SCANとMEMOは別系列です。最終索引更新：2026年12月23日。</p></div>
 <div class="grid" id="articles" aria-label="公開記事一覧・新しい順">
@@ -400,7 +411,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 50px;font-size:12px;color
 </div>
 <p id="empty" hidden>該当する記事はありません。別のキーワードをお試しください。</p>
 </main>
-<footer><div class="wrap foot"><span>© A_L_I_S_E — 公開記事索引</span><span><a href="about.html">A_L_I_S_Eとは</a>　<a href="https://s99lab.github.io/smeta-note-index.html">S. Meta記事索引 →</a>　<a href="https://s99lab.github.io/index_ja.html">S. Meta研究ポータル</a>　<a href="https://note.com/alise_s99lab">note原文</a>　<a href="questions.html">問いから探す</a>　<a href="data/questions.json">問いデータ (JSON)</a>　<a href="data/articles.json">記事データ (JSON)</a>　<a href="feed.xml">RSS購読</a></span></div></footer>
+<footer><div class="wrap foot"><span>© A_L_I_S_E — 公開記事索引</span><span><a href="about.html">A_L_I_S_Eとは</a>　<a href="https://s99lab.github.io/smeta-note-index.html">S. Meta記事索引 →</a>　<a href="https://s99lab.github.io/index_ja.html">s99Lab 研究ポータル</a>　<a href="https://s99lab.github.io/index_ja.html#research-map">研究の解説・原文一覧</a>　<a href="https://note.com/alise_s99lab">note原文</a>　<a href="questions.html">問いから探す</a>　<a href="data/questions.json">問いデータ (JSON)</a>　<a href="data/articles.json">記事データ (JSON)</a>　<a href="feed.xml">RSS購読</a></span></div></footer>
 <script>
 const input=document.getElementById("filter"),entries=[...document.querySelectorAll(".entry")],count=document.getElementById("count"),empty=document.getElementById("empty"),kindButtons=[...document.querySelectorAll("[data-filter-kind]")];
 let currentKind="all";
