@@ -1,9 +1,9 @@
 {
   "collection": "A_L_I_S_E scan",
   "source": "https://note.com/alise_s99lab",
-  "status": "56-indexed-note-links-author-and-public-sources-2027-01-02",
-  "index_updated": "2027-01-02",
-  "note": "56 unique note article URLs: 48 SCAN, 6 MEMO and two guides. SCAN #46–#48 published title, time, text and note tags checked through publicly retrieved note pages. #45 full body comparison still pending; earlier records preserved.",
+  "status": "57-indexed-note-links-author-and-public-sources-2027-01-03",
+  "index_updated": "2027-01-03",
+  "note": "57 unique note article URLs: 49 SCAN, 6 MEMO and two guides. SCAN #46–#49 published title, time, text and note tags checked through publicly retrieved note pages. #45 full body comparison still pending; earlier records preserved.",
   "guides": [
     {
       "key": "launch",
@@ -27,6 +27,18 @@
     }
   ],
   "articles": [
+    {
+      "type": "scan",
+      "number": 49,
+      "title": "新春・中国特集【第2部】習近平は、中国を掌握しているのか",
+      "published": "2027-01-02",
+      "time_jst": "22:18",
+      "url": "https://note.com/alise_s99lab/n/na4bb2a8f2a71",
+      "topic": "SCAN",
+      "summary": null,
+      "tags": [],
+      "verification": "Published note inspected 2027-01-03. Headline, 22:18 JST, text and ten hashtags checked. Article claims not independently verified."
+    },
     {
       "type": "scan",
       "number": 48,
