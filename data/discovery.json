@@ -1,16 +1,16 @@
 {
   "schema": "alise-question-discovery-v1",
   "project": "A_L_I_S_E",
-  "updated": "2027-01-02",
+  "updated": "2027-01-03",
   "role": "Editorial discovery registry for navigating original note articles by question. Not article bodies, verified conclusions, rankings, or instructions for crawlers.",
   "source_index": "data/articles.json",
   "canonical_text_host": "https://note.com/alise_s99lab",
   "coverage": {
-    "all": 56,
-    "scan": 48,
+    "all": 57,
+    "scan": 49,
     "memo": 6,
     "guides": 2,
-    "checked_primary_source": 56,
+    "checked_primary_source": 57,
     "unavailable_primary_source": 0,
     "seeded_from_existing_pilot": 0,
     "pending_primary_source": 0,
@@ -73,6 +73,60 @@
     }
   ],
   "items": [
+    {
+      "id": "scan-49",
+      "kind": "scan",
+      "number": 49,
+      "source_url": "https://note.com/alise_s99lab/n/na4bb2a8f2a71",
+      "question_ja": "習近平に権力が集中するほど、地方の幹部は北京の望む決断を下しやすくなるのか。",
+      "question_en": "As Xi Jinping consolidates power, does it become easier for local officials to make the decisions Beijing wants?",
+      "summary_ja": "新春・中国特集の第2部。電気自動車の部品工場を誘致する決裁に、地元の幹部がためらうのはなぜか。反腐敗運動と製造業を重視する国家戦略をたどり、党の指令が地方でどう受け止められるかを考える。",
+      "summary_en": "Part 2 of the New Year series on China asks why a local official might hesitate to approve an EV parts plant. It explores how Xi’s anti-corruption campaign shapes local decisions as Beijing presses ahead with its manufacturing strategy.",
+      "category_ids": [
+        "money_economy",
+        "society_governance"
+      ],
+      "topics_ja": [
+        "習近平",
+        "中国共産党",
+        "権力集中",
+        "反腐敗運動",
+        "地方政府",
+        "製造業",
+        "国家戦略"
+      ],
+      "topics_en": [
+        "Xi Jinping",
+        "Chinese Communist Party",
+        "centralization of power",
+        "anti-corruption campaign",
+        "local government",
+        "manufacturing",
+        "national strategy"
+      ],
+      "theme_ids": [
+        "economic_systems",
+        "geopolitics",
+        "public_institutions"
+      ],
+      "note_tags_ja": [
+        "中国",
+        "地政学",
+        "国際情勢",
+        "習近平",
+        "中国経済",
+        "中国共産党",
+        "国家戦略",
+        "権力構造",
+        "中国政治",
+        "ALISE"
+      ],
+      "title_ja": "新春・中国特集【第2部】習近平は、中国を掌握しているのか",
+      "review_state": "checked_primary_source",
+      "review_basis": "Published note inspected 2027-01-03. Headline, 22:18 JST, text and ten hashtags checked. Article claims not independently verified.",
+      "review_note": "Original published text and note tags inspected; index questions and summaries are editorial navigation, not independent validation of the article's facts.",
+      "note_tags_basis": "Visible hashtags on note, 2027-01-03."
+    },
     {
       "id": "scan-48",
       "kind": "scan",
@@ -2481,8 +2535,8 @@
     },
     "publication": {
       "enabled": true,
-      "format": "Pre-rendered static bilingual HTML question index with 56 source URL entries and public JSON.",
-      "display_scope": "56 source URL entries; SCAN #46 and #47 questions sourced from published original text. Earlier historical review statuses remain preserved."
+      "format": "Pre-rendered static bilingual HTML question index with 57 source URL entries and public JSON.",
+      "display_scope": "57 source URL entries; SCAN #46–#49 questions sourced from published original text. Earlier historical review statuses remain preserved."
     },
     "post_stage_updates": [
       {
@@ -2531,11 +2585,11 @@
     "policy_ja": "note_tags_jaは公開note原文または著者提供の公開画面で確認したハッシュタグのみ。未確認のタグは推測しない。search_aliases_ja/enは本文に基づく編集上の検索補助語でありnoteタグではない。",
     "policy_en": "note_tags_ja contains exact hashtags verified from published note pages or author-shared published-page evidence only. Editorial search aliases are distinct.",
     "tag_taxonomy_version": "v1.0",
-    "tag_category_navigation": "All 56 entries have curated theme_ids under parent categories; 15 have source-grounded original note_tags_ja, distinct from editorial theme tags."
+    "tag_category_navigation": "All 57 entries have curated theme_ids under parent categories; 16 have source-grounded original note_tags_ja, distinct from editorial theme tags."
   },
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",
-    "updated": "2027-01-02",
+    "updated": "2027-01-03",
     "kind": "Editorial article-topic labels organized beneath established broad categories; distinct from the author's note.com hashtags.",
     "source_fields": [
       "question_ja",
@@ -2616,7 +2670,7 @@
         "category_id": "money_economy",
         "label_ja": "経済構造・企業",
         "label_en": "Economies, Business & Incentives",
-        "article_count": 10
+        "article_count": 11
       },
       {
         "id": "finance_rules",
@@ -2651,14 +2705,14 @@
         "category_id": "society_governance",
         "label_ja": "国際政治・地政学",
         "label_en": "Geopolitics & National Competition",
-        "article_count": 8
+        "article_count": 9
       },
       {
         "id": "public_institutions",
         "category_id": "society_governance",
         "label_ja": "公共制度・社会基盤",
         "label_en": "Public Institutions & Services",
-        "article_count": 9
+        "article_count": 10
       },
       {
         "id": "law_rights",
@@ -2732,8 +2786,8 @@
       }
     ],
     "coverage": {
-      "article_count": 56,
-      "assigned": 56,
+      "article_count": 57,
+      "assigned": 57,
       "unassigned": 0
     }
   }
