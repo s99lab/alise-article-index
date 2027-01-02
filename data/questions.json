@@ -1,15 +1,15 @@
 {
   "schema": "alise-question-index-v1",
   "site": "https://s99lab.github.io/alise-article-index/",
-  "updated": "2026-12-23",
-  "description_ja": "A_L_I_S_Eの55件（SCAN47、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #46・#47の公開原文・日時・noteタグを確認済み。記事内の事実主張を独立検証したという意味ではない。原文全文はnote。",
-  "description_en": "Bilingual editorial navigation to 55 Japanese note entries (47 SCAN, 6 MEMO and 2 guides). SCAN #46 and #47 published text, timestamps and original note hashtags were inspected via public note results. Article assertions are not independently fact-checked. Full text remains on note.",
+  "updated": "2027-01-02",
+  "description_ja": "A_L_I_S_Eの56件（SCAN48、MEMO6、案内2）を、原文と著者提供資料に基づく問い・要約・編集分類から探す公開索引。SCAN #46–#48の公開原文・日時・noteタグを確認済み。記事内の事実主張を独立検証したという意味ではない。原文全文はnote。",
+  "description_en": "Bilingual editorial navigation to 56 Japanese note entries (48 SCAN, 6 MEMO and 2 guides). SCAN #46–#48 published text, timestamps and original note hashtags were inspected via public note results. Article assertions are not independently fact-checked. Full text remains on note.",
   "text_canonical_host": "https://note.com/alise_s99lab",
   "language_note": "English questions and summaries are editorial reading guides, not certified translations of the Japanese full text.",
   "evidence_note": "Checked means the article text or an author-provided copy was inspected for editorial indexing, not that external assertions were independently fact-checked.",
   "counts": {
-    "total": 55,
-    "scan": 47,
+    "total": 56,
+    "scan": 48,
     "memo": 6,
     "guide": 2
   },
@@ -51,6 +51,58 @@
     }
   ],
   "items": [
+    {
+      "id": "scan-48",
+      "kind": "scan",
+      "number": 48,
+      "article_title_ja": "新春・中国特集【第1部】中国のマンションを建てた人は、いま",
+      "published": "2027-01-02",
+      "source_url": "https://note.com/alise_s99lab/n/n2618a43e9f1a",
+      "question_ja": "中国で新しい産業が育っても、マンションを建ててきた人たちは、暮らしを支えられる仕事に移れるのか。",
+      "question_en": "As new industries grow in China, can the workers who built its apartment blocks find jobs that support their families?",
+      "summary_ja": "新春・中国特集の第1部。建設現場で働いてきた農民工の暮らしから、不動産不況が雇用と地方政府の土地収入にどう響くかを追う。日本のバブル崩壊後と比べ、産業の成長と働き手の再就職にかかる時間の差を考える。",
+      "summary_en": "Part 1 of the New Year series on China follows migrant construction workers through the property downturn. It compares local land revenues and employment in China with public works in Japan after its bubble burst, asking how long workers can wait for a new livelihood.",
+      "category_ids": [
+        "money_economy",
+        "real_estate_housing",
+        "society_governance"
+      ],
+      "topics_ja": [
+        "中国経済",
+        "農民工",
+        "建設業",
+        "再就職",
+        "地方財政",
+        "土地使用権",
+        "公共事業"
+      ],
+      "topics_en": [
+        "Chinese economy",
+        "migrant workers",
+        "construction",
+        "reemployment",
+        "local government finance",
+        "land use rights",
+        "public works"
+      ],
+      "theme_ids": [
+        "economic_systems",
+        "property_markets",
+        "public_institutions"
+      ],
+      "note_tags_ja": [
+        "中国",
+        "経済",
+        "国際情勢",
+        "中国経済",
+        "失われた30年",
+        "バブル崩壊",
+        "雇用問題",
+        "不動産バブル",
+        "ALISE",
+        "中国特集"
+      ]
+    },
     {
       "id": "scan-47",
       "kind": "scan",
@@ -2230,8 +2282,8 @@
       ]
     }
   ],
-  "search_notes_ja": "全55件に既存7分野と25の編集テーマタグを適用。note正式タグは公開原文または著者提供の公開画面により14件確認。編集テーマと実タグは別情報として管理する。",
-  "search_notes_en": "All 55 indexed entries have curated editorial theme IDs under seven broad categories. Original note hashtags are verified for 14 entries using retrieved published pages or author-shared published-page evidence.",
+  "search_notes_ja": "全56件に既存7分野と25の編集テーマタグを適用。note正式タグは公開原文または著者提供の公開画面により15件確認。編集テーマと実タグは別情報として管理する。",
+  "search_notes_en": "All 56 indexed entries have curated editorial theme IDs under seven broad categories. Original note hashtags are verified for 15 entries using retrieved published pages or author-shared published-page evidence.",
   "theme_taxonomy": {
     "schema": "alise-editorial-theme-tags-v1",
     "parent_categories": [
@@ -2305,7 +2357,7 @@
         "category_id": "money_economy",
         "ja": "経済構造・企業",
         "en": "Economies, Business & Incentives",
-        "article_count": 9
+        "article_count": 10
       },
       {
         "id": "finance_rules",
@@ -2319,7 +2371,7 @@
         "category_id": "real_estate_housing",
         "ja": "不動産市場・価格",
         "en": "Property Markets & Prices",
-        "article_count": 4
+        "article_count": 5
       },
       {
         "id": "housing_costs",
@@ -2347,7 +2399,7 @@
         "category_id": "society_governance",
         "ja": "公共制度・社会基盤",
         "en": "Public Institutions & Services",
-        "article_count": 8
+        "article_count": 9
       },
       {
         "id": "law_rights",
@@ -2422,10 +2474,10 @@
     ],
     "note": "Each curated editorial theme tag belongs to one broad category. An article may have multiple themes. Original note hashtags are maintained in note_tags_ja only when verified; these are not interchangeable.",
     "coverage": {
-      "article_count": 55,
-      "assigned": 55,
+      "article_count": 56,
+      "assigned": 56,
       "unassigned": 0
     },
-    "updated": "2026-12-23"
+    "updated": "2027-01-02"
   }
 }
