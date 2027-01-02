@@ -1,9 +1,9 @@
 {
   "collection": "A_L_I_S_E scan",
   "source": "https://note.com/alise_s99lab",
-  "status": "55-indexed-note-links-author-and-public-sources-2026-12-23",
-  "index_updated": "2026-12-23",
-  "note": "55 unique note article URLs: 47 SCAN, 6 MEMO and two guides. SCAN #46 and #47 published title, time, text and note tags checked through publicly retrieved note pages. #45 full body comparison still pending; earlier records preserved.",
+  "status": "56-indexed-note-links-author-and-public-sources-2027-01-02",
+  "index_updated": "2027-01-02",
+  "note": "56 unique note article URLs: 48 SCAN, 6 MEMO and two guides. SCAN #46–#48 published title, time, text and note tags checked through publicly retrieved note pages. #45 full body comparison still pending; earlier records preserved.",
   "guides": [
     {
       "key": "launch",
@@ -27,6 +27,18 @@
     }
   ],
   "articles": [
+    {
+      "type": "scan",
+      "number": 48,
+      "title": "新春・中国特集【第1部】中国のマンションを建てた人は、いま",
+      "published": "2027-01-02",
+      "time_jst": "10:22",
+      "url": "https://note.com/alise_s99lab/n/n2618a43e9f1a",
+      "topic": "SCAN",
+      "summary": null,
+      "tags": [],
+      "verification": "Published note inspected 2027-01-02. Headline, 10:22 JST, text and ten hashtags checked. Article claims not independently verified."
+    },
     {
       "type": "scan",
       "number": 47,
